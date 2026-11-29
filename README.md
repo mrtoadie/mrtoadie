@@ -29,6 +29,7 @@ The cluster feed updates every 5 minutes. If the cluster is down, the page degra
 
 | Project                                                                  | What it does                                                                         |
 | ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| **[go-kubecontext-switcher](https://github.com/mrtoadie/go-kubecontext-switcher)** | A fast, interactive Kubernetes context switcher for the terminal |
 | **[go-clustercheck](https://github.com/mrtoadie/go-clustercheck)**       | Kubernetes production-readiness audit as a single static Go binary.                  |
 | **[lab](https://github.com/mrtoadie/lab)**                               | personal lab environment                                                             |
 | **[go-check-cert](https://github.com/mrtoadie/go-check-cert)**           | Go CLI for certificate validation — expiry, issuer and SANs at a glance              |
