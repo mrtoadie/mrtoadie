@@ -36,9 +36,9 @@ The cluster feed updates every 5 minutes. If the cluster is down, the page degra
 | **[go-velero-manager](https://github.com/mrtoadie/go-velero-manager)**   | Interactive TUI for managing Velero backups in Kubernetes (Charm Huh, no Bubble Tea) |
 | **[kvm-configurator](https://github.com/mrtoadie/kvm-configurator)**     | Declarative KVM VMs — define specs instead of typing `virt-install` flags            |
 | **[mrtoadie.github.io](https://github.com/mrtoadie/mrtoadie.github.io)** | Static portfolio + live k3s dashboard, fed by a bash pipeline                        |
-| **[dotfiles](https://github.com/mrtoadie/dotfiles)**                     | My Linux dotfiles — for inspiration, or copy what you like                           |
 
-More configs, manifests and the collector pipeline behind the dashboard live in my [lab](https://github.com/mrtoadie/lab).
+
+
 
 ## 🛠️ Toolbox
 
